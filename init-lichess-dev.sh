@@ -9,7 +9,7 @@ CSRF_ORIGIN="${LILA_CSRF_ORIGIN:-http://localhost:9663}"
 
 START_DIR_FILE="${TMPDIR:-/tmp}/lichess-start-dir"
 SESSION_NAME="my_session"
-WSL_DISTRO="Ubuntu-24.04"
+WSL_DISTRO="Ubuntu-26.04"
 
 LILA_DIR="$DEFAULT_LILA_DIR"
 if [[ -f "$START_DIR_FILE" ]]; then
